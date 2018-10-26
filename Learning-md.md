@@ -1,0 +1,26 @@
+## Aufgaben des Anwenders
+| A1 | Hören in aktueller Gruppe                                   |
+|----|-------------------------------------------------------------|
+| A2 | Hören in anderer Gruppe                                     |
+| A3 | Sprechen in aktueller Gruppe                                |
+| A4 | Sprechen in anderer Gruppe                                  |
+| A5 | Persönliche Nachricht (Individual Call) in aktueller Gruppe |
+
+## Funktionen der App, die dafür notwendig sind
+| Funktions# | Funktionstyp | Beschreibung                                                 | Vorschläge/Ideen                                                        |
+|------------|--------------|--------------------------------------------------------------|-------------------------------------------------------------------------|
+| F1         | Aktion       | Lauschen                                                     | immer aktiv?                                                            |
+| F2         | Aktion       | Gruppenwechsel                                               | Keyword "Gruppenwechsel"                                                |
+| F3         | Aktion       | Sprachübertragung in Gruppe                                  | Keyword "Nachricht"                                                     |
+| F4         | Aktion       | Sprachübertragung an einzelnen Teilnehmer (Individual Call)  | Keyword "Chat"                                                          |
+| F5         | Info         | Teilnehmer aktuelle Gruppe                                   | akustisch und/oder visuell                                              |
+| F6         | Info         | Alle verfügbaren Gruppen                                     | akustisch und/oder visuell                                              |
+| F7         | Info         | Eingehender Gruppenfunkspruch : Name d. Absenders und Gruppe | akustisch und visuell Ton/Symbol anders als F8                          |
+| F8         | Info         | Eingehender Individual Call: Name d. Absenders und Gruppe    | akustisch und visuell Ton/Symbol anders als F7                          |
+| F9         | Bestätigung  | Sprachübertragung aktiv                                      | akustisch und/oder visuell                                              |
+| F10        | Bestätigung  | Sprachübertragung erfolgreich abgeschlossen                  |  akustisch und/oder visuell                                             |
+| F11        | Bestätigung  | Sprachübertragung nicht erfolgreich abgeschlossen            | akustisch und/oder visuell                                              |
+| F12        | Bestätigung  | Gruppenwechsel erfolgreich abgeschlossen                     | akustisch und/oder visuell                                              |
+| F13        | Bestätigung  | Individual Call erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
+| F14        | Bestätigung  | Individual Call nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
+| F15        | Bestätigung  | System lauscht wieder                                        | akustisch und/oder visuell kann ggf. mit F10, F12, F13 verbunden werden |
