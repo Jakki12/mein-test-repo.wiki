@@ -9,7 +9,7 @@
 ## Funktionen der App, die dafür notwendig sind
 | Funktions# | Funktionstyp | Beschreibung                                                 | Vorschläge/Ideen                                                        |
 |------------|--------------|--------------------------------------------------------------|-------------------------------------------------------------------------|
-| F1         | Aktion       | Lauschen                                                     | immer aktiv?                                                            |
+| F1         | Aktion       | Lauschen in Gruppe                                           |                                                            |
 | F2         | Aktion       | Gruppenwechsel                                               | Keyword "Gruppenwechsel"                                                |
 | F3         | Aktion       | Sprachübertragung in Gruppe                                  | Keyword "Nachricht"                                                     |
 | F4         | Aktion       | Sprachübertragung an einzelnen Teilnehmer (Individual Call)  | Keyword "Chat"                                                          |
