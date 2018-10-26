@@ -13,7 +13,7 @@
 | F2         | Aktion       | Gruppenwechsel                                               | Keyword "Gruppenwechsel"                                                |
 | F3         | Aktion       | Sprachübertragung in Gruppe                                  | Keyword "Nachricht"                                                     |
 | F4         | Aktion       | Sprachübertragung an einzelnen Teilnehmer (Individual Call)  | Keyword "Chat"                                                          |
-| F5         | Info         |                                                              | immer visuell verfügbar?                                                |
+| F5         | Info         | Aktuelle Gruppe                                              | immer visuell verfügbar?                                                |
 | F6         | Info         | Teilnehmer aktuelle Gruppe                                   | akustisch und/oder visuell                                              |
 | F7         | Info         | Alle verfügbaren Gruppen                                     | akustisch und/oder visuell                                              |
 | F8         | Info         | Eingehender Gruppenfunkspruch : Name d. Absenders und Gruppe | akustisch und visuell Ton/Symbol anders als F8                          |
