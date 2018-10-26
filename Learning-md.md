@@ -16,8 +16,8 @@
 | F5         | Info         | Aktuelle Gruppe                                              | immer visuell verfügbar?                                                |
 | F6         | Info         | Teilnehmer aktuelle Gruppe                                   | akustisch und/oder visuell                                              |
 | F7         | Info         | Alle verfügbaren Gruppen                                     | akustisch und/oder visuell                                              |
-| F8         | Info         | Eingehender Gruppenfunkspruch : Name d. Absenders und Gruppe | akustisch und visuell Ton/Symbol anders als F8                          |
-| F9         | Info         | Eingehender Individual Call: Name d. Absenders und Gruppe    | akustisch und visuell Ton/Symbol anders als F7                          |
+| F8         | Info         | Eingehender Gruppenfunkspruch : Name d. Absenders (und Gruppe) | akustisch und visuell Ton/Symbol anders als F8                          |
+| F9         | Info         | Eingehender Individual Call: Name d. Absenders (und Gruppe)    | akustisch und visuell Ton/Symbol anders als F7                          |
 | F10        | Bestätigung  | Sprachübertragung aktiv                                      | akustisch und/oder visuell                                              |
 | F11        | Bestätigung  | Sprachübertragung erfolgreich abgeschlossen                  |  akustisch und/oder visuell                                             |
 | F12        | Bestätigung  | Sprachübertragung nicht erfolgreich abgeschlossen            | akustisch und/oder visuell                                              |
