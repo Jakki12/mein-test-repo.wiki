@@ -10,7 +10,8 @@
 | Funktions# | Funktionstyp | Beschreibung                                                 | Vorschläge/Ideen                                                        |
 |------------|--------------|--------------------------------------------------------------|-------------------------------------------------------------------------|
 | F1         | Aktion       | Lauschen in Gruppe                                           |                                                            |
-| F2         | Aktion       | Gruppenwechsel                                               | Keyword "Gruppenwechsel"                                                |
+| F2         | Aktion       | Lauschen auf Gruppenwechsel                                  | Keyword "Gruppenwechsel" + gewünschte Gruppe
+| F3         | Aktion       | Gruppe überprüfen                                            |
 | F3         | Aktion       | Sprachübertragung in Gruppe                                  | Keyword "Nachricht"                                                     |
 | F4         | Aktion       | Sprachübertragung an einzelnen Teilnehmer (Individual Call)  | Keyword "Chat"                                                          |
 | F5         | Info         | Aktuelle Gruppe                                              | immer visuell verfügbar?                                                |
