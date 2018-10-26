@@ -24,4 +24,4 @@
 | F13        | Bestätigung  | Gruppenwechsel erfolgreich abgeschlossen                     | akustisch und/oder visuell                                              |
 | F14        | Bestätigung  | Individual Call erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
 | F15        | Bestätigung  | Individual Call nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
-| F15        | Bestätigung  | System lauscht wieder                                        | akustisch und/oder visuell kann ggf. mit F10, F12, F13 verbunden werden |
+| F15        | Bestätigung  | System lauscht wieder                              | akustisch und/oder visuell kann ggf. mit F11, F13, F14 verbunden werden |
