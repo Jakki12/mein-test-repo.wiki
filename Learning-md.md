@@ -4,7 +4,7 @@
 | A2 | Hören in anderer Gruppe                                     |
 | A3 | Sprechen in aktueller Gruppe                                |
 | A4 | Sprechen in anderer Gruppe                                  |
-| A5 | Persönliche Nachricht (Individual Call) in aktueller Gruppe |
+| A5 | Persönliche Nachricht (kein Individual Call) in aktueller Gruppe |
 
 ## Funktionen der App, die dafür notwendig sind
 | Funktions# | Funktionstyp | Beschreibung                                                 | Vorschläge/Ideen                                                        |
