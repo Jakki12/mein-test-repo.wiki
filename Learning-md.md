@@ -13,7 +13,7 @@
 | F2         | Aktion       | Lauschen auf Gruppenwechsel                                  | Keyword "Gruppenwechsel" + gewünschte Gruppe
 | F3         | Aktion       | Gruppe überprüfen                                            |
 | F4         | Aktion       | Sprachübertragung in Gruppe                                  | Keyword "Nachricht"                                                     |
-| F5         | Aktion       | Sprachübertragung an einzelnen Teilnehmer (Individual Call)  | Keyword "Chat"                                                          |
+| F5         | Aktion       | Sprachübertragung an einzelnen Teilnehmer innerhalb aktueller Gruppe (Einzelnachricht, kein Individual Call)  | Keyword "Einzelnachricht"                                                          |
 | F6         | Info         | Aktuelle Gruppe                                              | immer visuell verfügbar?                                                |
 | F7         | Info         | Teilnehmer aktuelle Gruppe                                   | akustisch und/oder visuell                                              |
 | F8         | Info         | Alle verfügbaren Gruppen                                     | akustisch und/oder visuell                                              |
@@ -24,6 +24,6 @@
 | F13        | Bestätigung  | Sprachübertragung nicht erfolgreich abgeschlossen            | akustisch und/oder visuell                                              |
 | F14        | Bestätigung  | Gruppenwechsel erfolgreich abgeschlossen                     | akustisch und/oder visuell        
 | F15        | Bestätigung  | Gruppenwechsel nicht erfolgreich abgeschlossen               | akustisch und/oder visuell                        |
-| F16        | Bestätigung  | Individual Call erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
-| F17        | Bestätigung  | Individual Call nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
+| F16        | Bestätigung  | Einzelnachricht erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
+| F17        | Bestätigung  | Einzelnachricht nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
 | F18        | Bestätigung  | System lauscht wieder                              | akustisch und/oder visuell kann ggf. mit F12-F17 verbunden werden |
