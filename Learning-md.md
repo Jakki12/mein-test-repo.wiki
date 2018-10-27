@@ -22,7 +22,8 @@
 | F11        | Bestätigung  | Sprachübertragung aktiv                                      | akustisch und/oder visuell                                              |
 | F12        | Bestätigung  | Sprachübertragung erfolgreich abgeschlossen                  |  akustisch und/oder visuell                                             |
 | F13        | Bestätigung  | Sprachübertragung nicht erfolgreich abgeschlossen            | akustisch und/oder visuell                                              |
-| F14        | Bestätigung  | Gruppenwechsel erfolgreich abgeschlossen                     | akustisch und/oder visuell                                              |
-| F15        | Bestätigung  | Individual Call erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
-| F16        | Bestätigung  | Individual Call nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
-| F17        | Bestätigung  | System lauscht wieder                              | akustisch und/oder visuell kann ggf. mit F12, F13 F14, F15 verbunden werden |
+| F14        | Bestätigung  | Gruppenwechsel erfolgreich abgeschlossen                     | akustisch und/oder visuell        
+| F15        | Bestätigung  | Gruppenwechsel nicht erfolgreich abgeschlossen               | akustisch und/oder visuell                        |
+| F16        | Bestätigung  | Individual Call erfolgreich abgeschlossen                    | akustisch und/oder visuell                                              |
+| F17        | Bestätigung  | Individual Call nicht erfolgreich abgeschlossen              | akustisch und/oder visuell                                              |
+| F18        | Bestätigung  | System lauscht wieder                              | akustisch und/oder visuell kann ggf. mit F12-F17 verbunden werden |
